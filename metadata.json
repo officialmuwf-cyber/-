@@ -1,0 +1,6 @@
+{
+  "name": "Parinoy Matrimony",
+  "description": "An elegant, AI-powered Bengali matchmaking and matrimony application where users can build profiles, search for partners, get AI matchmaking consultation, and simulate conversations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
